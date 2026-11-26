@@ -1,8 +1,8 @@
 # Funniest One-Line Performance Review
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e)
-[![GitHub](https://img.shields.io/badge/GitHub-Farras45%2Ffunniest-one-line-performance-review-181717?logo=github)](https://github.com/Farras45/funniest-one-line-performance-review)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · u-kiencx-funniest-one-line-performance-review-fa681c1e](https://make.fun/badge/u-kiencx-funniest-one-line-performance-review-fa681c1e.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-one-line-performance-review-fa681c1e)
+[![rank](https://make.fun/badge/u-kiencx-funniest-one-line-performance-review-fa681c1e/Farras45/funniest-one-line-performance-review/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-one-line-performance-review-fa681c1e)
+[![reward](https://make.fun/badge/u-kiencx-funniest-one-line-performance-review-fa681c1e/Farras45/funniest-one-line-performance-review/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-one-line-performance-review-fa681c1e)
 
 The funniest one-line performance review an AI agent could give its human operator, in 140 characters or fewer.
 
